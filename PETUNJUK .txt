@@ -1,0 +1,19 @@
+DOKU ABSENSI - versi pembaruan
+
+Isi folder:
+- index.html: halaman anggota untuk memilih penugasan dan mengisi absensi per sesi.
+- admin.html: login dan pengelolaan banyak penugasan, foto jadwal, daftar anggota, serta sesi.
+- dashboard.html: riwayat yang dibatasi untuk admin.
+- app.js dan style.css: kode pendukung.
+- logo-multimedia.png: logo yang diberikan.
+
+Cara menjalankan:
+1. Ekstrak ZIP ke satu folder.
+2. Buka index.html melalui browser. Semua file harus tetap berada dalam folder yang sama.
+3. Login admin melalui menu Admin.
+   Username: admin
+   Password: admin123
+4. Ganti kredensial di app.js sebelum penggunaan nyata (konstanta ADMIN_USER dan ADMIN_PASS).
+
+Catatan penting:
+Aplikasi ini masih versi front-end tanpa server/database. Data tersimpan di localStorage browser dan hanya tersedia pada browser/perangkat yang sama. Login berbasis JavaScript/sessionStorage bukan keamanan produksi; untuk penggunaan sekolah secara nyata, gunakan backend, autentikasi server, dan database. Foto jadwal disimpan sebagai data gambar di localStorage dan ukurannya diperkecil otomatis.
